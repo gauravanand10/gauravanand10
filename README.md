@@ -18,13 +18,35 @@
 ### 🚀 About Me
 
 - 🔧 Exploring **VLSI Design & Verification**, RTL and embedded systems
-- 🧠 Working with **RISC-V, hardware accelerators & systolic arrays**
-- 🔌 Building **AMBA AHB protocol** designs and verification environments
+- 🧠 Building **INT8 hardware accelerators** in hand-written RTL, from golden model to bitstream
+- 🎮 Bringing up **FPGA SoCs** end to end: soft CPUs, AXI, DDR3 and custom video RTL
 - 🏭 Exploring **ASIC design flow, DFT & formal verification**
-- 🌱 Currently building projects around **hardware architecture and digital design**
+- 🌱 Currently modelling a **5-stage RV32I core** in Gem5
 - 🏢 Member of **@VLSI-INTEGRATION**
 - 🤝 Open to collaborating on **RTL, VLSI and hardware projects**
 - 📫 Reach me via the links below!
+
+---
+
+### 📌 Featured Projects
+
+**VLSI / FPGA**
+
+| Project | What it is | Result |
+|---|---|---|
+| [**DOOM on a Kintex-7**](https://github.com/gauravanand10/Doom-MicroBlaze) | Bare-metal MicroBlaze SoC on the KC705 with custom 720p HDMI video RTL | **47.6 FPS** timedemo on the board |
+| [**YOLOv4-tiny Accelerator**](https://github.com/gauravanand10/YOLOV4-TINY-FPGA-ACCELERATOR) | Hand-written INT8 RTL on a ZCU104, no DPU or HLS | Bit-exact vs golden model, **≈25 fps** in RTL sim |
+| [**Sobel Systolic Accelerator**](https://github.com/gauravanand10/SOBEL-EDGE-DETECTION-SYSTOLIC-ACCELERATOR) | 3×3 systolic arrays through Genus, LEC, scan and ATPG | **99.94 %** test coverage, 7.02 mW |
+| [**AMBA-AHB Controller**](https://github.com/gauravanand10/AMBA-AHB-Protocol-Controller-Design-Verification) | AHB master, slave, decoder and mux with burst transfers | **100 MHz**, zero setup / hold violations |
+| [**Asynchronous FIFO**](https://github.com/gauravanand10/parameterized-asynchronous-fifo) | Parameterised dual-clock FIFO with Gray-code CDC | 10 testbenches, routed on Basys 3 |
+
+**Embedded Systems**
+
+| Project | What it is | Result |
+|---|---|---|
+| [**Multi-Sensor FPGA Perception**](https://github.com/gauravanand10/fpga-multisensor-perception) | INT8 U-Net + 8×8 ToF distance fusion on an Artix-7 | **13.3 ms** inference, 14.5 fps on board |
+
+Full case studies: **[gauravanand10.github.io](https://gauravanand10.github.io)**
 
 ---
 
@@ -39,6 +61,8 @@
   <img src="https://img.shields.io/badge/-TCL-black?style=flat-square&logo=gnu-bash" />
   <img src="https://img.shields.io/badge/-ASIC%20Flow-black?style=flat-square" />
   <img src="https://img.shields.io/badge/-FPGA-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/-MicroBlaze-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/-AXI-black?style=flat-square" />
 </p>
 
 **EDA / Verification**
@@ -50,6 +74,7 @@
   <img src="https://img.shields.io/badge/-Innovus-black?style=flat-square" />
   <img src="https://img.shields.io/badge/-Modus-black?style=flat-square" />
   <img src="https://img.shields.io/badge/-Voltus-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/-Vivado-black?style=flat-square" />
 </p>
 
 **Software / Web**
@@ -85,6 +110,10 @@
 ### 🌐 Connect with Me
 
 <p align="left">
+  <a href="https://gauravanand10.github.io">
+    <img src="https://img.shields.io/badge/-Portfolio-0e75b6?style=flat-square&logo=googlechrome&logoColor=white" />
+  </a>
+
   <a href="https://github.com/gauravanand10">
     <img src="https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github&logoColor=white" />
   </a>
