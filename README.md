@@ -45,6 +45,8 @@
 | Project | What it is | Result |
 |---|---|---|
 | [**Multi-Sensor FPGA Perception**](https://github.com/gauravanand10/fpga-multisensor-perception) | INT8 U-Net + 8×8 ToF distance fusion on an Artix-7 | **13.3 ms** inference, 14.5 fps on board |
+| [**ESP32 Quadcopter**](https://github.com/gauravanand10/ESP32-Quadcopter-Flight-Controller) | ESP32 flight controller: MPU6050 complementary filter, cascaded angle + rate PID, FlySky input | Four-motor ESC control at **500 Hz** |
+| [**ESP32 Otto Robot**](https://github.com/gauravanand10/ESP32-OTTO-ROBOT) | Otto Ninja robot driven by a joystick ESP32 over Wi-Fi / UDP, differential servo drive | **HC-SR04** obstacle stop, joystick control on two ESP32s |
 
 Full case studies: **[gauravanand10.github.io](https://gauravanand10.github.io)**
 
